@@ -15,4 +15,7 @@ optional arguments:
   -nd, --not_display    Flag used to disable display the profile.
   
   -c CHORD, --chord           set the total length of the chord.
+
   -pr PRECISION, --precision  set the precision of coordinates when saving to file.
+
+
